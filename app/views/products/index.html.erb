@@ -2,6 +2,9 @@
 
 <ul>
   <% @products.each do |product| %>
-    <li><%= product.title, product_path(product) %> - $<%= product.price %></li>
+    <li>
+    <%= link _to product.title, product_path(product) %> - $<%= product.price %>
+
+    </li>
   <% end %>
 </ul>
