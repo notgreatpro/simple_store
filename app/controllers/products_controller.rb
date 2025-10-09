@@ -1,5 +1,5 @@
 class ProductsController < ApplicationController
-  def index
+  def show
     @products = Product.find(params[:id])
   end
 end
