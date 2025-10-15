@@ -1,5 +1,5 @@
 Rails.application.routes.draw do
-  get "products/index"
+  #get "products/index"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
   get '/products', to: 'products#index'
   get '/products/:id', to: 'products#show', as:'product'
@@ -12,5 +12,6 @@ Rails.application.routes.draw do
   # get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
 
   # Defines the root path route ("/")
-  # root "posts#index"
+  resources  :products, only: [:index, :show]
+  root  "products#index"
 end
